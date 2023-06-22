@@ -1,0 +1,7 @@
+I'll cover the different sharing mechanisms in Salesforce and what they actually mean
+
+* Criteria-based Sharing Rules
+* Ownership-based sharing rules
+* Sharing sets
+* Share groups
+*Implicit 
